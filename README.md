@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:08-12-2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -12,30 +12,41 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+1. Create a New Design:
 
-### STEP-2:
-Select sketch option and choose create sketch
+   Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
+   <img width="370" height="753" alt="image" src="https://github.com/user-attachments/assets/67c3ef2e-f94f-4eb5-a1fa-1220c3b8d633" />
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+2.Sketch the end profile:
+ 
+   Select the YZ plane and start a sketch. Draw the C-shaped end profile shown in the drawing. The outer profile is 30 mm high and 30 mm wide. The inner opening is 26 mm high, leaving a 2 mm wall at the top and bottom. Close the profile so it forms one continuous C-shaped region.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+3.Add the corner radius:
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+   Apply a 1 mm radius (R1) to the outside corner indicated on the drawing. Keep the other corners square unless the drawing specifies otherwise. Add dimensions and constraints so the profile is fully defined.
+
+4.Extrude the profile:
+ 
+   Finish the sketch and use Extrude to extend the C-shaped profile by 33 mm. Check that the extrusion direction matches the length shown in the side view.
+   
+   <img width="569" height="270" alt="image" src="https://github.com/user-attachments/assets/e1e1f972-7d58-484f-9f09-a832a27d7071" />
+
+5.Check the opening:
+
+   Rotate the model and confirm that the C-shaped opening runs along the 33 mm length. The top and bottom arms should each be 2 mm thick, with a 26 mm gap between them.
+
+6.Inspect and save:
+ 
+   Check the overall dimensions against the drawing: 30 mm high, 30 mm wide, and 33 mm long. Confirm the 1 mm radius and save the design as EX 5.2.
+   
+   <img width="486" height="652" alt="image" src="https://github.com/user-attachments/assets/799fbe67-25f3-49c4-8b3e-62e8174dfdeb" />
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="853" height="634" alt="image" src="https://github.com/user-attachments/assets/1fbb110c-b2e4-415f-8008-10d1cf8f2eb3" />
 
 
 ## RESULT:
